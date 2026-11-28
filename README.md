@@ -26,4 +26,4 @@ Hey, I'm Josh. I'm interested in **coding, technology, and building things.**
 - Creating Roblox projects
 - Learning new technologies
 
-###*Thanks for visiting my profile.*
+### *Thanks for visiting my profile.*

@@ -28,6 +28,6 @@ Hey, I'm Josh. I'm interested in **coding, technology, and building things.**
 
 ### *Thanks for visiting my profile.*
 
-<p align="center">
+<p align="left">
   <img src="./puffercat.gif" width="400">
 </p>

@@ -1,8 +1,7 @@
 # **Josh**
 
 ### About Me
-Hey, I'm Josh. I'm interested in **coding, technology, and building things.** I enjoy working on projects, experimenting with new ideas, and learning new things.
-
+Hey, I'm Josh. I'm interested in **coding, technology, and building things.**
 ---
 
 ### **Interests**
